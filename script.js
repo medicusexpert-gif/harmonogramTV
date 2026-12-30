@@ -255,7 +255,7 @@ async function loadData() {
                         rowDatePart ? rowDatePart[1] : null;
 
                     const isCellInSelectedMonth =
-                        (rowMonth === currentViewMonth);
+                        (rowMonth === currentViewMonth) || isToday;
 
                     if (j > 1) {
 
